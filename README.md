@@ -1,6 +1,6 @@
 ### F.-X. Cart-Tanneur
 
-I write practical, code-driven introductions to actuarial mathematics, drawing on more than two decades in the insurance industry in capital, risk management and finance. Every figure in my books is reproduced by open-source Python code that runs in a web browser, with nothing to install.
+I have written practical, code-driven introductions to life and non-life actuarial mathematics, drawing on more than two decades in the insurance industry in capital, risk management and finance. Every figure in my books is reproduced by open-source Python code that runs in a web browser, with nothing to install.
 
 **Books: *Practical Introduction to Actuarial Mathematics with Python***
 
