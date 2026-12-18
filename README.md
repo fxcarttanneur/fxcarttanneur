@@ -23,6 +23,18 @@ An open-source Python pipeline, paired with an AI governance agent, that replace
 
 Read the [documentation on GitBook](https://fx-cart-tanneur.gitbook.io/fx-cart-tanneur-docs/prism-17) (start with [Getting started](https://fx-cart-tanneur.gitbook.io/fx-cart-tanneur-docs/prism-17/getting-started)), the [white paper](https://github.com/fxcarttanneur/prism-17-ifrs17-expenses/blob/main/docs/paper/prism17_white_paper.md), or [run the notebooks in your browser](https://fxcarttanneur.github.io/prism-17-ifrs17-expenses/lab/index.html?path=01_monthly_close.ipynb). Releases are archived on Zenodo: [DOI 10.5281/zenodo.25092978](https://doi.org/10.5281/zenodo.25092978).
 
+**Featured project: [Prism-PC-Bridge](https://github.com/fxcarttanneur/prism-pc-bridge), dual-ledger close and Combined Ratio walk for P&C insurers**
+
+An open-source Python pipeline, paired with an AI governance agent, for property and casualty insurers that report under both the Swiss statutory accounts and IFRS 17. In one run it closes the books on both bases, the Local GAAP Combined Ratio and the IFRS 17 insurance service result under the Premium Allocation Approach, and explains the gap between them driver by driver: the B65-B66 expense boundary, acquisition cost timing, claims discounting, and the Risk Adjustment and Loss Component. The reconciliation comes out of the close instead of being rebuilt by hand afterwards. It is the P&C companion to Prism-17: the two share the same expense method but no code, and each runs on its own.
+
+| Area | What it covers |
+|---|---|
+| Pipeline | Two-stage step-down of expenses, PAA and discounted LIC valuation, exact Combined Ratio walk, eight control gates including multi-period profit conservation |
+| Governance | AI agent that drafts the CFO commentary and only proposes reclassifications, human sign-off by pull request, Audit Pack on every close |
+| Documentation | [Bridge mathematics](https://github.com/fxcarttanneur/prism-pc-bridge/blob/main/docs/02-combined-ratio-bridge-math.md), [control assertions](https://github.com/fxcarttanneur/prism-pc-bridge/blob/main/docs/appendix-b-control-assertions.md), [close acceleration](https://github.com/fxcarttanneur/prism-pc-bridge/blob/main/docs/05-close-acceleration-dag.md) and a reproducible Q1-Q4 case study on synthetic data, with every figure generated from the code |
+
+Read the [documentation on GitBook](https://fx-cart-tanneur.gitbook.io/fx-cart-tanneur-docs/prism-pc-bridge) (start with [Getting started](https://fx-cart-tanneur.gitbook.io/fx-cart-tanneur-docs/prism-pc-bridge/getting-started)), the [Q1-Q4 case study](https://github.com/fxcarttanneur/prism-pc-bridge/blob/main/docs/07-q1-q4-case-study.md), or [run the notebook in your browser](https://fxcarttanneur.github.io/prism-pc-bridge/lab/index.html?path=01_pc_combined_ratio_walk.ipynb). Releases are archived on Zenodo: [DOI 10.5281/zenodo.25380818](https://doi.org/10.5281/zenodo.25380818).
+
 **Tools:** Python (NumPy, pandas, SciPy, Matplotlib), pytest, Jupyter and JupyterLite, Quarto and LaTeX.
 
 
