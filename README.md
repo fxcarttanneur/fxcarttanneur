@@ -16,9 +16,9 @@ Comments and corrections on the books are welcome through each repository's issu
 One `lumen` command in two editions. It holds no actuarial formulas or data of its own: it calls each module's own entry point in turn, applies that module's control gates and writes a single close summary.
 
 - **Lumen Suite** is free and open source (MIT) and runs Lumen-17. The [latest release](https://github.com/fxcarttanneur/lumen-suite/releases/latest) has the code, documentation and notebooks of Lumen-17 in one download.
-- **Lumen Suite Pro** is commercial. It adds the other six modules to the same command, for one close across life and P&C.
+- **Lumen Suite Pro** is commercial. It adds the other seven modules to the same command, for one close across life and P&C.
 
-Life and P&C logic stay in separate packages and every module still runs on its own. The documentation of all seven modules is public.
+Life and P&C logic stay in separate packages and every module still runs on its own. The documentation of all eight modules is public.
 
 | Module | Business | What it covers | Docs |
 |---|---|---|---|
@@ -29,6 +29,7 @@ Life and P&C logic stay in separate packages and every module still runs on its 
 | [Lumen-PC-Bridge](https://fx-cart-tanneur.gitbook.io/fx-cart-tanneur-docs/lumen-pc-bridge) (commercial) | P&C | Dual-ledger close on Swiss statutory and IFRS 17 (PAA) bases with an exact Combined Ratio walk, driver by driver | [GitBook](https://fx-cart-tanneur.gitbook.io/fx-cart-tanneur-docs/lumen-pc-bridge) |
 | [Lumen-RI](https://fx-cart-tanneur.gitbook.io/fx-cart-tanneur-docs/lumen-ri) (commercial) | P&C, net | Reinsurance held (IFRS 17.60-70A) and the gross-to-net close bridge for quota share, surplus and excess of loss treaties, including the Loss-Recovery Component | [GitBook](https://fx-cart-tanneur.gitbook.io/fx-cart-tanneur-docs/lumen-ri) |
 | [Lumen-PAA](https://fx-cart-tanneur.gitbook.io/fx-cart-tanneur-docs/lumen-paa) (commercial) | P&C | Premium allocation approach (IFRS 17.53-59): eligibility test for multi-year groups, onerous groups, liabilities for remaining coverage and incurred claims, and the walk from the undiscounted to the IFRS 17 Combined Ratio | [GitBook](https://fx-cart-tanneur.gitbook.io/fx-cart-tanneur-docs/lumen-paa) |
+| [Lumen-Pulse](https://fx-cart-tanneur.gitbook.io/fx-cart-tanneur-docs/lumen-pulse) (commercial) | Group | Flash estimate of the IFRS 17 insurance result on working day 2 with a band, CSM runway, what-if stresses, draft CFO commentary and a comparison with the final close | [GitBook](https://fx-cart-tanneur.gitbook.io/fx-cart-tanneur-docs/lumen-pulse) |
 
 `lumen run all --verify` runs every installed module and writes one `suite_close_summary.json`; `lumen status` lists the modules with their versions. Every module comes with synthetic data, and Lumen-17 has a notebook you can [run in your browser](https://fxcarttanneur.github.io/lumen-17-ifrs17-expenses/lab/index.html?path=01_monthly_close.ipynb). Read the [Lumen documentation on GitBook](https://fx-cart-tanneur.gitbook.io/fx-cart-tanneur-docs/).
 
