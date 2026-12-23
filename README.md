@@ -18,7 +18,7 @@ One `lumen` command in two editions. It holds no actuarial formulas or data of i
 - **Lumen Suite** is free and open source (MIT) and runs Lumen-17. The [latest release](https://github.com/fxcarttanneur/lumen-suite/releases/latest) has the code, documentation and notebooks of Lumen-17 in one download.
 - **Lumen Suite Pro** is commercial. It adds the other seven modules to the same command, for one close across life and P&C.
 
-Life and P&C logic stay in separate packages and every module still runs on its own. The documentation of all eight modules is public.
+All eight modules are part of the [Lumen series](https://fx-cart-tanneur.gitbook.io/fx-cart-tanneur-docs). Life and P&C logic stay in separate packages and every module still runs on its own. The documentation of all eight modules is public.
 
 | Module | Business | What it covers | Docs |
 |---|---|---|---|
